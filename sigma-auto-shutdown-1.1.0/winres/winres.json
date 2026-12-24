@@ -1,0 +1,41 @@
+{
+  "RT_GROUP_ICON": {
+    "#1": {
+      "0000": [
+        "icon_16.png",
+        "icon_24.png",
+        "icon_32.png",
+        "icon_48.png",
+        "icon_60.png",
+        "icon_256.png"
+      ]
+    }
+  },
+  "RT_MANIFEST": {
+    "#1": {
+      "0409": "app.manifest"
+    }
+  },
+  "RT_VERSION": {
+    "#1": {
+      "0000": {
+        "fixed": {
+          "file_version": "1.1.0.0",
+          "product_version": "1.1.0.0"
+        },
+        "info": {
+          "0409": {
+            "CompanyName": "Sigma-4pc.com",
+            "FileDescription": "Sigma Auto Shutdown",
+            "FileVersion": "1.1.0.0",
+            "InternalName": "SigmaAutoShutdown",
+            "LegalCopyright": "Copyright \u00a9 2026 Sigma-4pc.com",
+            "OriginalFilename": "Sigma Auto Shutdown 1.1.0.exe",
+            "ProductName": "Sigma Auto Shutdown",
+            "ProductVersion": "1.1.0"
+          }
+        }
+      }
+    }
+  }
+}
